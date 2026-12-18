@@ -6,7 +6,7 @@ Windows와 macOS 환경을 지원하며, 운영체제에 맞는 파일을 다운
 
 ## 📥 다운로드
 
-[GitHub Releases에서 다운로드하기](../../releases/latest)
+[TypingPet 다운로드](https://github.com/limlimlim99/TypingPet/tree/main/dist)
 
 | 운영체제 | 다운로드 파일 |
 |---|---|
